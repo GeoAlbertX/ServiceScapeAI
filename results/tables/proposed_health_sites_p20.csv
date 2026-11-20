@@ -1,0 +1,21 @@
+settlement_id,settlement_type,unserved_people_in_settlement,current_walk_min_to_public_health,people_covered_if_built,lga,longitude,latitude
+1904,Large village,9355,80,9552,Yewa North,2.86185,7.27408
+1401,Large village,539,89,4977,Abeokuta North,3.08926,7.39259
+5635,Large village,163,103,4625,Ijebu North,4.11297,6.94714
+4404,Large village,228,108,4565,Ijebu North,4.16393,7.05736
+6362,Large village,521,107,4188,Ijebu East,4.47115,6.87653
+4973,Large village,240,101,3747,Ijebu North,3.86507,7.00736
+5691,Large village,166,125,3371,Ijebu East,4.52656,6.94147
+4136,Large village,125,78,3350,Yewa North,2.84018,7.07235
+2524,Large village,170,88,3283,Odeda,3.30664,7.25681
+3958,Large village,310,120,3269,Yewa North,2.79217,7.09766
+1722,Large village,369,111,3127,Imeko Afon,2.81833,7.35005
+4297,Village,93,98,3122,Ijebu North,3.99918,7.06588
+5355,Large village,487,84,2919,Ijebu East,4.45605,6.96792
+6981,Large village,107,94,2893,Ijebu East,4.26105,6.81473
+6368,Large village,105,92,2811,Yewa North,2.78322,6.87874
+592,Village,86,156,2796,Imeko Afon,2.85177,7.5952
+475,Large village,126,148,2729,Imeko Afon,2.77288,7.63859
+2642,Large village,428,76,2581,Yewa North,2.9298,7.2352
+6076,Village,102,138,2517,Ijebu East,4.35451,6.90853
+1007,Village,93,66,2512,Imeko Afon,3.03489,7.46768

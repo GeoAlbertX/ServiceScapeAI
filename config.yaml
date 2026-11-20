@@ -1,0 +1,63 @@
+# =====================================================================
+#  ServiceScape AI: study settings
+#  Change `state` to run the same analysis for another Nigerian state.
+# =====================================================================
+
+study_area:
+  state: "Ogun"               # state name as used by GRID3 / geoBoundaries
+  buffer_km: 15               # facilities and roads just across the state border are included,
+                              # so people near the border are not wrongly counted as unserved
+  crs: "EPSG:32631"           # UTM zone 31N (metres), used for all distance and travel-time work
+  cell_size_m: 100
+
+data:
+  population_url: "https://data.worldpop.org/GIS/Population/Global_2000_2020_Constrained/2020/maxar_v1/NGA/nga_ppp_2020_constrained.tif"
+  boundaries_adm1_url: "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1.geojson"
+  boundaries_adm2_url: "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NGA/ADM2/geoBoundaries-NGA-ADM2_simplified.geojson"
+  health_service: "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/arcgis/rest/services/GRID3_NGA_Health_Facilities_v4_0/FeatureServer/0"
+  schools_service: "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/arcgis/rest/services/Schools_in_Nigeria/FeatureServer/0"
+  overpass_urls:
+    - "https://overpass.kumi.systems/api/interpreter"
+    - "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+    - "https://overpass-api.de/api/interpreter"
+
+# Travel speeds (km/h). Rural planning uses walking, because many rural residents
+# walk to clinics and schools. The "motorised" speeds (cars, buses, okada) are used
+# only as a sensitivity test. Off-road movement is always on foot.
+travel:
+  off_road_kmh: 4.0
+  walking_on_road_kmh: 5.0
+  motorised:
+    motorway: 60
+    trunk: 60
+    primary: 50
+    secondary: 40
+    tertiary: 30
+    unclassified: 25
+    residential: 20
+    living_street: 15
+    road: 20
+    track: 15
+    path: 5
+
+access:
+  health_thresholds_min: [30, 60]   # walking minutes to the nearest public health facility
+  school_threshold_min: 30          # walking minutes to the nearest public primary school
+  rural_access_buffer_km: 2.0       # SDG 9.1.1 Rural Access Index: within 2 km of an all-season road
+  all_season_roads: [motorway, trunk, primary, secondary, tertiary]
+
+urbanisation:                       # Degree of Urbanisation (UN Statistical Commission 2020)
+  urban_centre: {density: 1500, population: 50000}
+  urban_cluster: {density: 300, population: 5000}
+
+settlements:
+  dbscan_eps_m: 200                 # rural populated cells closer than this belong to one settlement
+  dbscan_min_samples: 1
+  n_types: 3                        # k-means typology of rural settlements
+
+optimisation:
+  coverage_min: 60                  # a new public health facility "covers" a rural settlement
+                                    # within this walking time (about 5 km)
+  candidate_min_population: 50      # rural settlements at least this big can host a new facility
+  max_candidates: 600
+  p_values: [5, 10, 20, 30]         # numbers of new facilities to site

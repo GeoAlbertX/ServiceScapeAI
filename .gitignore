@@ -1,0 +1,15 @@
+# Downloaded data (about 170 MB) - recreated automatically by run.py
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

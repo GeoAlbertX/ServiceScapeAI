@@ -1,0 +1,9 @@
+service,threshold_min,all_%,urban_centre_%,urban_cluster_%,rural_%,rural_people_beyond
+"Public health facility, walking",30,85.8,97.83,79.89,44.74,441344.16
+"Public health facility, walking",60,97.01,100.0,99.32,77.38,180657.33
+"Any health facility (incl. private), walking",30,90.74,99.4,90.43,51.33,388689.74
+"Any health facility (incl. private), walking",60,97.85,100.0,99.92,82.7,138132.83
+"Public health facility, motorised",30,98.82,100.0,99.98,90.44,76320.06
+"Public health facility, motorised",60,99.74,100.0,100.0,97.92,16613.59
+"Public primary school, walking",30,93.26,98.88,93.02,67.82,257045.2
+"Any primary school (incl. private), walking",30,95.58,99.87,97.55,70.77,233482.73

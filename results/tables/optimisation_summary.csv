@@ -1,0 +1,5 @@
+new_facilities,budget_p,solver_status,people_newly_covered,share_of_unserved_rural_%,people_per_facility
+5,5,Optimal,28443.3,15.7,5688.7
+10,10,Optimal,45347.8,25.1,4534.8
+20,20,Optimal,72582.8,40.2,3629.1
+30,30,Optimal,93668.6,51.8,3122.3

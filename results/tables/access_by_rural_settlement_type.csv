@@ -1,0 +1,4 @@
+settlement_type,population,health_within_30min_%,health_within_60min_%,school_within_30min_%,mean_walk_min_to_health
+Hamlet,38001.41,22.82,61.67,48.76,67.68
+Village,148901.14,30.43,71.96,59.09,55.4
+Large village,611783.68,49.59,79.68,71.12,39.34
