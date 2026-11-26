@@ -67,8 +67,8 @@ Facilities recorded as not functional are excluded. Public facilities are the pl
 Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/GeoAlbertX/servicescape-ai.git
-cd servicescape-ai
+git clone https://github.com/GeoAlbertX/ServiceScapeAI.git
+cd ServiceScapeAI
 pip install -r requirements.txt
 python tests/test_methods.py
 python run.py
